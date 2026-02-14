@@ -1,0 +1,70 @@
+/* Page layout */
+.home {
+  padding: 24px;
+  max-width: 1400px;
+  margin: 25;
+}
+
+/* Section title */
+.section-title {
+  color: white;
+  font-size: 28px;
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+
+/* Responsive movie grid */
+.movie-grid {
+  display: grid;
+  gap: 20px;
+
+  /* Mobile first */
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* Tablet */
+@media (min-width: 640px) {
+  .movie-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Small laptop */
+@media (min-width: 900px) {
+  .movie-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Desktop */
+@media (min-width: 1200px) {
+  .movie-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+/* Large desktop */
+@media (min-width: 1500px) {
+  .movie-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+/* Load more button */
+.load-more {
+  margin: 40px auto;
+  display: block;
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #e50914;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.load-more:hover {
+  background-color: #b20710;
+  transform: translateY(-2px);
+}
